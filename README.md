@@ -54,7 +54,7 @@ Out-of-sample window 2024-08-06 to 2026-03-30, 87 OOS events, net of 5 bps/side:
 
 ## Repository
 ```
-data/raw/            original NSE CSVs (3 files)
+data/raw /           original NSE CSVs 
 data/processed/      cleaned merged daily file
 src/                 config, data_loader, features, signals, labeling, validation, model, backtest, metrics
 tests/               causality, purging, labeling, weights tests (pytest)
